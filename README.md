@@ -1,7 +1,7 @@
 # Banking-System-C
 ## 1. Project Description
 
-The Bank Management System is a console-based application developed in the C programming language that performs essential banking operations. The system stores account records in a singly linked list. This enables faster searching, dynamic insertion, and better memory utilization. Persistent storage is implemented through file handling (accounts.dat and history.txt) to ensure that data remains intact even after program termination.
+The Bank Management System is a console-based C application for basic banking operations. It stores account records in a singly linked list and uses file handling for persistent storage (accounts.dat and history.txt).
 
 The program demonstrates key concepts of data structures (linked lists), file I/O, dynamic memory allocation, pointers, and real-time transactional updates.
 
@@ -119,7 +119,7 @@ Pauses execution until user input to improve user interface interaction.
 ## Files Included
 ### File	Purpose
 
-bank_system.c	       - Main implementation of the banking system
+finishbank.c      - Main implementation of the banking system
 
 accounts.dat	       - Binary storage for account records
 
@@ -129,4 +129,4 @@ README.md	           - Project documentation
 
 ## Conclusion
 
-This project effectively demonstrates real-time banking operations using linked lists and persistent file storage in C. Converting from direct file access to a linked list significantly improved efficiency and flexibility in managing account records.
+The project demonstrates basic banking operations using linked lists and persistent file storage in C.
